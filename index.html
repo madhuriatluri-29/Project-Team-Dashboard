@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Placeonix | Team Operations</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+  <div><img src="images.png" alt="image" width="200" height="100"></div><div><small><span>TEAM OPERATIONS</span></small></div>
+  <div class="side-label">Workspace</div>
+  <nav class="nav" id="nav">
+    <button class="active" data-page="overview"><span class="ico">▦</span>Overview</button>
+    <button data-page="tasks"><span class="ico">☷</span>Task management</button>
+    <button data-page="board"><span class="ico">▤</span>Work board</button>
+    <button data-page="projects"><span class="ico">▣</span>Projects</button>
+    <button data-page="team"><span class="ico">♙</span>Team directory</button>
+    <button data-page="updates"><span class="ico">◷</span>Work updates</button>
+    <button data-page="submissions"><span class="ico">⇧</span>Work submissions</button>
+    <button data-page="leave"><span class="ico">▤</span>Leave management</button>
+    <button data-page="attendance"><span class="ico">◷</span>Attendance</button>
+    <button data-page="approvals"><span class="ico">✓</span>Approvals</button>
+    <button data-page="announcements"><span class="ico">▣</span>Announcements</button>
+    <button data-page="notifications"><span class="ico">♧</span>Notifications</button>
+    <button data-page="reports"><span class="ico">▥</span>Reports</button>
+  </nav>
+  <div class="side-label">Account</div>
+  <nav class="nav"><button data-page="settings"><span class="ico">⚙</span>Workspace settings</button></nav>
+  <div class="sidebar-bottom"><div class="user-mini"><div class="avatar" id="sideAvatar">MA</div><div><strong id="sideName">Manager</strong><span id="sideRole">Project Manager</span></div></div></div>
+</aside>
+<main class="main">
+<header class="topbar"><div class="crumb">Workspace / <strong id="crumbTitle">Overview</strong></div><div class="top-actions"><span class="muted" style="font-size:11px">Demo account</span><select id="roleSelect" class="role-select" aria-label="Switch demo account"></select><button class="icon-btn" id="notificationBtn" title="Notifications">♧</button><div class="avatar" id="topAvatar">MA</div></div></header>
+<div class="content" id="content"></div>
+</main>
+</div>
+<div id="modalRoot"></div><div id="toastRoot"></div>
+<script src="app.js" defer></script>
+<footer style="text-align: center;">Copyright © 2026 Placeonix</footer>
+</body>
+</html>
